@@ -14,7 +14,7 @@ import numpy as np
 st.title("Demo interactiva con Streamlit prueba editar texto")
 
 # Entrada de texto
-nombre = st.text_input("¿Cuál es tu nombre?", "Invitado")
+nombre = st.text_input("¿Cuál es tu nombre machucao?", "Invitado")
 st.write(f"Hola, **{nombre}** 👋")
 
 # Generar y mostrar un gráfico
