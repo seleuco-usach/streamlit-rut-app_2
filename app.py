@@ -11,7 +11,7 @@ import pandas as pd
 import numpy as np
 
 # Título
-st.title("Demo interactiva con Streamlit")
+st.title("Demo interactiva con Streamlit prueba editar texto")
 
 # Entrada de texto
 nombre = st.text_input("¿Cuál es tu nombre?", "Invitado")
